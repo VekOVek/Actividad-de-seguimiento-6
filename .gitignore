@@ -1,0 +1,6 @@
+# Archivos compilados
+__pycache__/
+*.pyc
+
+# Entorno Virtual
+venv/

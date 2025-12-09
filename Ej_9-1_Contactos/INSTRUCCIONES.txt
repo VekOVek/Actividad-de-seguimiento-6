@@ -1,0 +1,14 @@
+PROYECTO: Agenda de Contactos (Ejercicio 9.1)
+NOMBRE: Kevin Alexander Alvarez Echeverri
+CURSO: Programación Orientada a Objetos
+
+--- INSTRUCCIONES DE EJECUCIÓN RÁPIDA (WINDOWS) ---
+
+1.  Busque el archivo "iniciar_app.bat" en esta carpeta.
+2.  Haga doble clic sobre él.
+3.  El sistema configurará el entorno y abrirá el programa automáticamente.
+
+--- NOTA ---
+
+Este proyecto utiliza un entorno virtual (venv) para guardar las dependencias.
+Librerías requeridas: tkcalendar (incluida en requirements.txt).
